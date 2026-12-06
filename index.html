@@ -83,7 +83,7 @@
 </div>
 
 <script>
-  // One row per channel. Arabic accounts use the base handle, English accounts add ".en".
+  // One row per channel. Arabic accounts use the base handle, English accounts add "_en".
   const CHANNELS = [
     { key: 'news',   j: '#FFFFFF', l: '#FF5A1F', ar: { name: 'جولة', sub: 'الخبر أولاً' }, en: { name: 'Jawla', sub: 'News first' },
       handle: 'jawlanetwork' },
@@ -103,7 +103,7 @@
     const en = lang === 'en';
     document.getElementById('channels').innerHTML = CHANNELS.map(c => {
       const t = c[lang];
-      const h = en ? c.handle + '.en' : c.handle;
+      const h = en ? c.handle + '_en' : c.handle;
       const tt = (!en && c.tiktokAr) ? c.tiktokAr : h;
       return `<section class="card ${c.key}" aria-label="${t.name}">
         <div class="head">${mark(c)}<div><h2 class="name">${t.name}</h2><p class="sub">${t.sub}</p></div></div>
