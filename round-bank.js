@@ -1,0 +1,28 @@
+/* daily round questions, copied from index.html; the first option is correct */
+const BANK = [
+ [['news','في أي مدينة يقع المقر الرئيسي للأمم المتحدة؟','Which city hosts the United Nations headquarters?',['نيويورك','جنيف','باريس'],['New York','Geneva','Paris']],
+  ['news','ما عاصمة أستراليا؟','What is the capital of Australia?',['كانبرا','سيدني','ملبورن'],['Canberra','Sydney','Melbourne']],
+  ['news','ما العملة الرسمية في اليابان؟','What is the official currency of Japan?',['الين','اليوان','الوون'],['Yen','Yuan','Won']],
+  ['news','كم عدد الأعضاء الدائمين في مجلس الأمن الدولي؟','How many permanent members does the UN Security Council have?',['خمسة','سبعة','عشرة'],['Five','Seven','Ten']],
+  ['news','ما أكبر محيط في العالم؟','Which is the largest ocean?',['الهادئ','الأطلسي','الهندي'],['Pacific','Atlantic','Indian']]],
+ [['sports','كم لاعباً يبدأ المباراة في فريق كرة القدم؟','How many players start a match in a football team?',['أحد عشر','عشرة','تسعة'],['Eleven','Ten','Nine']],
+  ['sports','كم لاعباً من فريق كرة السلة يكون داخل الملعب؟','How many basketball players per team are on court?',['خمسة','ستة','سبعة'],['Five','Six','Seven']],
+  ['sports','كم حلقة في الشعار الأولمبي؟','How many rings are in the Olympic symbol?',['خمس','ست','أربع'],['Five','Six','Four']],
+  ['sports','في التنس، ماذا تعني كلمة love في النتيجة؟','In tennis, what does "love" mean in the score?',['صفر','تعادل','نقطة الفوز'],['Zero','A tie','Match point']],
+  ['sports','ما مدة مباراة كرة القدم بلا وقت إضافي؟','How long is a football match without extra time?',['90 دقيقة','80 دقيقة','100 دقيقة'],['90 minutes','80 minutes','100 minutes']]],
+ [['gaming','ما اسم شقيق ماريو؟','What is the name of Mario\'s brother?',['لويجي','واريو','يوشي'],['Luigi','Wario','Yoshi']],
+  ['gaming','كم شكلاً مختلفاً للقطع في لعبة Tetris؟','How many different piece shapes does Tetris have?',['سبعة','خمسة','تسعة'],['Seven','Five','Nine']],
+  ['gaming','أي حيوان هو Sonic؟','What animal is Sonic?',['قنفذ','ثعلب','أرنب'],['A hedgehog','A fox','A rabbit']],
+  ['gaming','في Minecraft، أي مخلوق ينفجر عندما يقترب منك؟','In Minecraft, which mob explodes when it gets close?',['Creeper','Zombie','Skeleton'],['Creeper','Zombie','Skeleton']],
+  ['gaming','كم شبحاً يطارد Pac-Man في اللعبة الأصلية؟','How many ghosts chase Pac-Man in the original game?',['أربعة','ثلاثة','ستة'],['Four','Three','Six']]],
+ [['news','ما أقرب كوكب إلى الشمس؟','Which planet is closest to the Sun?',['عطارد','الزهرة','المريخ'],['Mercury','Venus','Mars']],
+  ['news','ما أكبر كوكب في المجموعة الشمسية؟','Which is the largest planet in the solar system?',['المشتري','زحل','نبتون'],['Jupiter','Saturn','Neptune']],
+  ['news','عند أي درجة يغلي الماء عند مستوى سطح البحر؟','At what temperature does water boil at sea level?',['100 مئوية','90 مئوية','120 مئوية'],['100 °C','90 °C','120 °C']],
+  ['news','أي غاز تمتصه النباتات من الهواء لصنع غذائها؟','Which gas do plants take from the air to make food?',['ثاني أكسيد الكربون','الأكسجين','النيتروجين'],['Carbon dioxide','Oxygen','Nitrogen']],
+  ['news','ما أسرع: الضوء أم الصوت؟','Which travels faster, light or sound?',['الضوء','الصوت','سرعتهما واحدة'],['Light','Sound','The same']]],
+ [['general','ما أقرب كوكب إلى الشمس؟','Which planet is closest to the Sun?',['عطارد','الزهرة','المريخ'],['Mercury','Venus','Mars']],
+  ['general','ما أطول حيوان على اليابسة؟','What is the tallest land animal?',['الزرافة','الفيل','الجمل'],['The giraffe','The elephant','The camel']],
+  ['general','ما الغاز الأكثر وفرة في الغلاف الجوي للأرض؟','Which gas is most abundant in the air?',['النيتروجين','الأكسجين','ثاني أكسيد الكربون'],['Nitrogen','Oxygen','Carbon dioxide']],
+  ['general','كم قارة في العالم بحسب التقسيم الشائع؟','How many continents are there in the common count?',['سبع','خمس','تسع'],['Seven','Five','Nine']],
+  ['general','ما أطول سلسلة جبال على اليابسة؟','What is the longest mountain range on land?',['الأنديز','الهيمالايا','الألب'],['The Andes','The Himalayas','The Alps']]]
+];

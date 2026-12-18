@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://jawlanetwork.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://jawlanetwork.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://jawlanetwork.com/terms.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://jawlanetwork.com/</loc></url>
+  <url><loc>https://jawlanetwork.com/politics.html</loc></url>
+  <url><loc>https://jawlanetwork.com/economy.html</loc></url>
+  <url><loc>https://jawlanetwork.com/misc.html</loc></url>
+  <url><loc>https://jawlanetwork.com/episodes.html</loc></url>
+  <url><loc>https://jawlanetwork.com/sport.html</loc></url>
+  <url><loc>https://jawlanetwork.com/channels.html</loc></url>
+  <url><loc>https://jawlanetwork.com/credits.html</loc></url>
+  <url><loc>https://jawlanetwork.com/play.html</loc></url>
+  <url><loc>https://jawlanetwork.com/joshua-fury.html</loc></url>
+  <url><loc>https://jawlanetwork.com/barcelona-malaga.html</loc></url>
+  <url><loc>https://jawlanetwork.com/hilal-abha.html</loc></url>
+  <url><loc>https://jawlanetwork.com/antonelli.html</loc></url>
+  <url><loc>https://jawlanetwork.com/celtics-cup.html</loc></url>
+  <url><loc>https://jawlanetwork.com/ahly-asyut.html</loc></url>
+  <url><loc>https://jawlanetwork.com/sport-football-history.html</loc></url>
+  <url><loc>https://jawlanetwork.com/sport-f1-history.html</loc></url>
+  <url><loc>https://jawlanetwork.com/sport-basketball-history.html</loc></url>
+  <url><loc>https://jawlanetwork.com/sport-tennis-history.html</loc></url>
+  <url><loc>https://jawlanetwork.com/sport-lusail-stadium.html</loc></url>
+  <url><loc>https://jawlanetwork.com/sport-maracana-stadium.html</loc></url>
+  <url><loc>https://jawlanetwork.com/sport-wembley-stadium.html</loc></url>
+  <url><loc>https://jawlanetwork.com/sport-offside-rule.html</loc></url>
+  <url><loc>https://jawlanetwork.com/sport-tennis-scoring.html</loc></url>
+  <url><loc>https://jawlanetwork.com/about.html</loc></url>
+  <url><loc>https://jawlanetwork.com/privacy.html</loc></url>
+  <url><loc>https://jawlanetwork.com/terms.html</loc></url>
+  <url><loc>https://jawlanetwork.com/en.html</loc></url>
 </urlset>
