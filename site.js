@@ -25,8 +25,8 @@ const SECT = [
     ['science', 'علوم وصحة وتقنية', 'KjBkO2xdcuo cX5yygnUYlw LBuT_8w4wZs']] }
 ].map(s => { const g = s.g.map(([id, h, v]) => ({ id, h, v: v.split(' ') })); return { ...s, g, v: g.flatMap(x => x.v) }; });
 const CH = [
-  ['jawlanetwork', 'جولة الأخبار', '#EFC235', 'قصص الأخبار وخلفياتها', 1], ['jawlasports', 'جولة الرياضة', '#00A866', 'التاريخ والملاعب والمباريات'], ['jawlagaming', 'جولة الألعاب', '#7A5CFF', 'تختيم وتجارب ألعاب'],
-  ['jawlanetwork_en', 'Jawla News', '#EFC235', 'الأخبار بالإنجليزية'], ['jawlasports_en', 'Jawla Sports', '#00A866', 'الرياضة بالإنجليزية'], ['jawlagaming_en', 'Jawla Gaming', '#7A5CFF', 'الألعاب بالإنجليزية']];
+  ['jawlanetwork', 'جولة الأخبار', '#EFC235', 'قصص الأخبار وخلفياتها', 1], ['jawlasports', 'جولة الرياضة', '#FF5A1F', 'التاريخ والملاعب والمباريات'], ['jawlagaming', 'جولة الألعاب', '#00D17A', 'تختيم وتجارب ألعاب'],
+  ['jawlanetwork_en', 'Jawla News', '#EFC235', 'الأخبار بالإنجليزية'], ['jawlasports_en', 'Jawla Sports', '#FF5A1F', 'الرياضة بالإنجليزية'], ['jawlagaming_en', 'Jawla Gaming', '#00D17A', 'الألعاب بالإنجليزية']];
 const NAV = [['index', 'الرئيسية'], ['politics', 'سياسة'], ['economy', 'اقتصاد'], ['misc', 'منوعات'], ['sport', 'رياضة'], ['channels', 'قنواتنا']];
 const MORE = [['episodes.html', 'الحلقات الطويلة'], ['play.html', 'العب واختبر'], ['list.html', 'قائمتي'], ['list.html#history', 'سجل المشاهدة'], ['about.html', 'من نحن'], ['en.html', 'English'], ['credits.html', 'مصادر الصور'], ['privacy.html', 'الخصوصية'], ['terms.html', 'الشروط']];
 
