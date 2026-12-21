@@ -120,6 +120,7 @@ const PIC = {
   '7KSPGv5qskc': ['أحمد الشرع والرئيس الأذربيجاني إلهام علييف، يوليو 2025.', 'المكتب الصحفي لرئيس أذربيجان، رخصة CC BY 4.0', 'https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_had_expanded_meeting_with_President_of_Syria,_July_2025_(5).jpg'],
   '3PIYqPD0ZNg': ['خيام في غزة، فبراير 2025.', 'Hla.bashbash، رخصة CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Tents_of_Gaza_during_the_Gaza_war_2023-2025_-_23.jpg'],
   'KkFvGgN1GWg': ['ماركو روبيو وفولوديمير زيلينسكي، فبراير 2026.', 'وزارة الخارجية الأمريكية، ملكية عامة', 'https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Meets_with_Ukrainian_President_(55095748288).jpg'],
+  'fOxyozoyk6Q': ['من غلاف الفيلم: بائع يفتح ظرف المئة ألف ليرة.', 'جولة، صورة مولّدة بالذكاء الاصطناعي', ''],
   'f7VZ_jvoYoM': ['برج آزادي في طهران.', 'بهادر هادی\u200cزاده، رخصة CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Azadi_Tower_at_night_in_low_angle.jpg'],
   '1DwoGsXXBUA': ['الرئيس الجزائري عبد المجيد تبون، يونيو 2023.', 'مجلس الدوما الروسي، رخصة CC BY 4.0', 'https://commons.wikimedia.org/wiki/File:Abdelmadjid_Tebboune_(2023).jpg']
 };

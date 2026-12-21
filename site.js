@@ -16,9 +16,9 @@ const SECT = [
     ['world', 'أمريكا والعالم', 'egPLQf35xUc waGrQPHuPpM 8Wso9dPgYXk KkFvGgN1GWg X_p2vmgn1PI _FqVU0U53eU ZKt6BP6C8mc'],
     ['eisenkot', 'آيزنكوت ونتنياهو', 'tCs1uLFovRY yTZPeSMKc90 Yot7VSkV66M vUj_NwBW0nU kRyJdojeXNs jED_l6HRayQ oQWCROdvl-c t1rrKhahdu4 EyiqEha-Xzk'],
     ['maghreb', 'الجزائر والمغرب', '2YklnSb2HYc UbAvDdeB4BE zosieHpV7TI 1DwoGsXXBUA']] },
-  { id: 'economy', h: 'اقتصاد', p: 'المال والنفط والأسعار، وأثرها في بيتك.', pic: 'f7VZ_jvoYoM', g: [
+  { id: 'economy', h: 'اقتصاد', p: 'المال والنفط والأسعار، وأثرها في بيتك.', pic: 'fOxyozoyk6Q', g: [
     ['money', 'المال والأعمال', 'F-t252ZWfII u830wA6NDNU'],
-    ['prices', 'الأسعار والعملات', 'f7VZ_jvoYoM Z52mz0f71kQ 8_TLukFtqVc He4DhbrbJG4'],
+    ['prices', 'الأسعار والعملات', 'fOxyozoyk6Q f7VZ_jvoYoM Z52mz0f71kQ 8_TLukFtqVc He4DhbrbJG4'],
     ['energy', 'النفط والطاقة', 'sK3Gry2QYHk Jvv0kWZM4qE']] },
   { id: 'misc', h: 'منوعات', p: 'قصص غريبة وعلوم وتقنية وصحة.', pic: '3_VVOx43Z5I', g: [
     ['stories', 'قصص غريبة', '3_VVOx43Z5I xsMKIdsMmeQ 9QHDkyAQfUU IGcOW2vuINk'],

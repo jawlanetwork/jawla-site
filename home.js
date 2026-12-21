@@ -1,5 +1,6 @@
 /* home page. Needs site.js */
 const HERO = [
+  ['fOxyozoyk6Q', 'مئة ألف ليرة', 'من ألفي دولار إلى سبعة', 'وضعها بائع في ظرف عام 2011. لم يلمسها أحد، وصارت تساوي بضعة دولارات.'],
   ['tCs1uLFovRY', 'من جندي', 'إلى رئيس حكومة', 'القصة الكاملة لغادي آيزنكوت، الرجل الذي أسقط نتنياهو.'],
   ['3_VVOx43Z5I', 'اختفى في البحر', 'لغز رئيس وزراء أستراليا', 'هارولد هولت اختفى في البحر، ولم يجدوه أبدًا.'],
   ['7KSPGv5qskc', 'اتفاق مع إسرائيل؟', 'الشرع يلمّح: ربما قريبًا', 'هل تنسحب إسرائيل من الأراضي السورية؟'],
@@ -8,7 +9,7 @@ const HERO = [
 ];
 /* id, heading, kind, videos, page behind the heading */
 const ROWS = [
-  ['new', 'آخر ما نشرنا', 'po', 'IbkouJQuVMg t3GiiLcrd3I raY9P3ZlT3k FBvxUkaFVH4 egPLQf35xUc GVMW-Gfn1yU 9QHDkyAQfUU KjBkO2xdcuo F-t252ZWfII MvER_Ds1-iM'],
+  ['new', 'آخر ما نشرنا', 'po', 'fOxyozoyk6Q IbkouJQuVMg t3GiiLcrd3I raY9P3ZlT3k FBvxUkaFVH4 egPLQf35xUc GVMW-Gfn1yU 9QHDkyAQfUU KjBkO2xdcuo F-t252ZWfII MvER_Ds1-iM'],
   ...SECT.map(s => [s.id, s.h, 'po', (s.id === 'politics' ? ['xg-C-WZL0wM', '2YklnSb2HYc', 'waGrQPHuPpM', '-XAPJFeG9B8', '8Wso9dPgYXk', '7KSPGv5qskc', 'KkFvGgN1GWg', '8CItKgRjOqE', 'hoQcuk1CwEU', '1DwoGsXXBUA'] : s.v).join(' '), s.id + '.html']),
   ['news', 'رياضة', 'nw', '', 'sport.html'],
   ['who', 'من هو؟ قصص صنّاع القرار', 'po', 'tCs1uLFovRY 2YklnSb2HYc 3_VVOx43Z5I u830wA6NDNU vUj_NwBW0nU kRyJdojeXNs Yot7VSkV66M yTZPeSMKc90 xsMKIdsMmeQ'],
